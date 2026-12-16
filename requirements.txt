@@ -1,0 +1,31 @@
+# Core web & AI detection
+streamlit>=1.55.0
+ultralytics>=8.4.0
+torch>=2.5.0
+torchvision>=0.20.0
+# Use only opencv-python (do NOT install opencv-python-headless alongside it)
+opencv-python>=4.10.0
+pillow>=12.0.0
+numpy>=2.3.0
+pandas>=2.3.0
+
+# Interactive mapping & geocoding
+folium>=0.20.0
+streamlit-folium>=0.27.0
+requests>=2.32.0
+
+# Machine learning road risk prediction
+scikit-learn>=1.6.0
+joblib>=1.4.0
+
+# Analytics & PDF reporting
+plotly>=6.0.0
+fpdf2>=2.8.0
+
+# Configuration & modular database layer
+python-dotenv>=1.2.0
+SQLAlchemy>=2.0.0
+PyMySQL>=1.1.0
+
+# Testing
+pytest>=9.0.0

@@ -1,0 +1,32 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# data_multiclass.example.yaml
+#
+# TEMPLATE FOR FUTURE MULTI-CLASS ROAD DAMAGE TRAINING (NOT TRAINED / NO DATASET INCLUDED)
+#
+# Supply an external labeled YOLO dataset (e.g., RDD2022 or municipal road survey
+# annotations) before running:
+#   python train.py --data data_multiclass.example.yaml --validate-only
+#   python train.py --data data_multiclass.example.yaml --weights yolov8s.pt --epochs 50
+#
+# Expected folder layout under `path`:
+#   dataset_multiclass/
+#     images/
+#       train/   *.jpg / *.png
+#       val/     *.jpg / *.png
+#     labels/
+#       train/   *.txt  (YOLO format: <class_id> <cx> <cy> <w> <h>)
+#       val/     *.txt
+# ──────────────────────────────────────────────────────────────────────────────
+
+path: dataset_multiclass
+train: images/train
+val: images/val
+
+nc: 6
+names:
+  0: pothole
+  1: longitudinal_crack
+  2: transverse_crack
+  3: alligator_crack
+  4: rutting
+  5: surface_patch

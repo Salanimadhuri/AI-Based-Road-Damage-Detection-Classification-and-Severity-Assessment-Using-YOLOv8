@@ -1,0 +1,47 @@
+# Python / Virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ultralytics/
+
+# Secrets & local configuration
+.env
+.streamlit/secrets.toml
+
+# Local database & generated assets
+detections.db
+detections.db-journal
+detections.db-wal
+detections.db-shm
+detected_potholes/
+backups/
+
+# Large external datasets (download separately via Roboflow / README)
+dataset/
+dataset_multiclass/
+dataset_multiclass_clean/
+
+# Base pretrained weights & heavy training outputs (keep best.pt + 6-class best.pt & eval curves tracked)
+yolov8n.pt
+yolov8s.pt
+runs/*
+!runs/detect/
+runs/detect/*
+!runs/detect/road_damage_6class/
+runs/detect/road_damage_6class/*
+!runs/detect/road_damage_6class/args.yaml
+!runs/detect/road_damage_6class/results.csv
+!runs/detect/road_damage_6class/weights/
+runs/detect/road_damage_6class/weights/*
+!runs/detect/road_damage_6class/weights/best.pt
+!runs/detect/runs/
+runs/detect/runs/*
+!runs/detect/runs/detect/
+runs/detect/runs/detect/*
+!runs/detect/runs/detect/eval_6class_test/
+runs/detect/runs/detect/eval_6class_test/*
+!runs/detect/runs/detect/eval_6class_test/*.png

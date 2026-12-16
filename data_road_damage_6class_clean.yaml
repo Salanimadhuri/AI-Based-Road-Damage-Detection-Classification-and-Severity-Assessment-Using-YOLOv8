@@ -1,0 +1,13 @@
+# Leakage-controlled 6-class Roboflow Road Damage Detection config (source-group split, seed=42).
+train: dataset_multiclass_clean/train/images
+val: dataset_multiclass_clean/valid/images
+test: dataset_multiclass_clean/test/images
+
+nc: 6
+names:
+  0: alligator cracking
+  1: edge cracking
+  2: longitudinal cracking
+  3: patching
+  4: rutting
+  5: transverse cracking

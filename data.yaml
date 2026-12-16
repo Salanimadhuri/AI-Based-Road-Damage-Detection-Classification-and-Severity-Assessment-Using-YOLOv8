@@ -1,0 +1,24 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# data.yaml  –  dataset configuration for pothole fine-tuning
+#
+# Directory layout expected under <path>:
+#
+#   dataset/
+#     images/
+#       train/   *.jpg / *.png
+#       val/     *.jpg / *.png
+#     labels/
+#       train/   *.txt  (YOLO format: class cx cy w h, normalised)
+#       val/     *.txt
+#
+# Edit the `path` value to point at your dataset root before running train.py.
+# ──────────────────────────────────────────────────────────────────────────────
+
+path:  dataset          # root directory of the dataset (relative to train.py)
+train: images/train     # training images  (relative to path)
+val:   images/val       # validation images (relative to path)
+
+# Class definitions
+nc: 1                   # number of classes
+names:
+  - pothole

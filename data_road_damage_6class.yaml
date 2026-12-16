@@ -1,0 +1,27 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# data_road_damage_6class.yaml
+#
+# Separate 6-Class Road Damage Training Configuration (Roboflow Version 4).
+# Designed for the Dual-Model Architecture:
+#   Model 1 (Existing, Preserved): best.pt                      -> Class: pothole
+#   Model 2 (Future 6-Class Run) : runs/detect/road_damage_6class/weights/best.pt
+#
+# Validate readiness (without training):
+#   .\venv\Scripts\python.exe train.py --data data_road_damage_6class.yaml --validate-only
+#
+# Future training command (requires approval; do not run until approved):
+#   .\venv\Scripts\python.exe train.py --weights yolov8s.pt --data data_road_damage_6class.yaml --epochs 50 --project runs/detect --name road_damage_6class
+# ──────────────────────────────────────────────────────────────────────────────
+
+train: dataset_multiclass/train/images
+val: dataset_multiclass/valid/images
+test: dataset_multiclass/test/images
+
+nc: 6
+names:
+  0: alligator cracking
+  1: edge cracking
+  2: longitudinal cracking
+  3: patching
+  4: rutting
+  5: transverse cracking
